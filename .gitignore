@@ -1,0 +1,19 @@
+# Real config (contains absolute paths / private context). Ship only *.example.json
+config.json
+contexts.json
+links.json
+overrides.json
+retoma.json
+
+# Generated / regenerable
+data/
+multiverso.html
+.last_regen
+regen.log
+regen.log.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+
+.DS_Store

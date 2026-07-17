@@ -1,0 +1,26 @@
+{
+  "output_dir": "data",
+  "template": "multiverso.template.html",
+  "html_output": "multiverso.html",
+  "max_depth_default": 4,
+  "context_cap": 280,
+  "exclude_dirs": [
+    "node_modules", ".git", "worktrees", "dist", "build", ".venv", "venv",
+    "__pycache__", ".next", ".cache", "backups", ".DS_Store"
+  ],
+  "exclude_regex": "(\\.zip$|\\.bak)",
+  "universes": [
+    {
+      "id": "backend", "name": "Backend API", "root": "/Users/you/projects/backend-api",
+      "kind": "backend", "accent": "#5EEAD4", "size": 1.2, "pa": 3.14159, "pr": 0.0,
+      "tagline": "the engine", "sub": "Core services, data pipeline, internal tooling.",
+      "max_depth_by_path": { "src": 5, "services": 5 }
+    },
+    {
+      "id": "webapp", "name": "Web App", "root": "/Users/you/projects/web-app",
+      "kind": "public", "accent": "#818CF8", "size": 1.0, "pa": -0.4, "pr": 1.0,
+      "tagline": "the product", "sub": "Customer-facing application.",
+      "max_depth_by_path": { "app": 5, "components": 4 }
+    }
+  ]
+}

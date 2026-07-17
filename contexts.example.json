@@ -1,0 +1,27 @@
+{
+  "_comment": "Registry of CONTEXTS. One context = one home folder = one working session. This is the source of truth for the per-context bootstrap. Memory itself lives in the agent's native store; here we only MAP which memories belong to each context. context_bootstrap.py reads that store and writes a managed block into each home_dir's CLAUDE.md.",
+  "generated": "2026-01-01",
+  "global_bootstrap": "~/notes/GLOBAL_CONTEXT.md",
+  "memory_store": "~/.claude/projects/<project-slug>/memory",
+  "globals": ["about-me", "coding-preferences"],
+  "contexts": [
+    {
+      "id": "backend",
+      "nombre": "Backend API",
+      "universo": "backend",
+      "accent": "#5EEAD4",
+      "home_dirs": ["/Users/you/projects/backend-api"],
+      "identidad": "Core backend services and data pipeline. Internal only.",
+      "memorias": ["architecture-decisions", "deployment-runbook"]
+    },
+    {
+      "id": "webapp",
+      "nombre": "Web App",
+      "universo": "webapp",
+      "accent": "#818CF8",
+      "home_dirs": ["/Users/you/projects/web-app"],
+      "identidad": "Customer-facing web application. Ships to production.",
+      "memorias": ["design-system", "api-contracts"]
+    }
+  ]
+}
